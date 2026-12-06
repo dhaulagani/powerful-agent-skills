@@ -1,5 +1,8 @@
 # ⚡ Powerful Agent Skills — The Fastest-Trending AI Agent Skills on GitHub (2026)
 
+> **Institutional Intelligence & Automation Toolkits:** Need 2026 AI Infrastructure CAPEX models, AI Red-Teaming security audits, or turnkey Solopreneur OS templates? Explore **[CariDuid Sovereign Intelligence](https://dhaulagani.github.io/sovereign-intelligence/)** *(Instant PayPal or Base USDC fulfillment)*.
+
+
 > **A verified, live-monitored registry of the 23 fastest-gaining AI Agent Skills, Harnesses, and Capabilities.**
 > *Updated automatically every 24 hours with live GitHub star velocity and one-command self-installation.*
 
